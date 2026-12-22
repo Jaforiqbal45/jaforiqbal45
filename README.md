@@ -125,3 +125,11 @@ An AI-focused digital assistant project.
 
 </div>
 
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Jaforiqbal45&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies" />
+</p>
+
