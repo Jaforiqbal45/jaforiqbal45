@@ -80,3 +80,24 @@ I'm passionate about technology, artificial intelligence, and modern digital inn
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:3730A3,100:101B3D&height=100&section=footer" width="100%"/>
 </p>
+
+<h2 align="center">🛠️ Technologies & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,kotlin,git,github,vscode,androidstudio,linux&theme=dark" />
+</p>
+
+<h2 align="center">🌟 What Drives Me</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Continuous%20Learning-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Innovation-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Creative%20Thinking-0891B2?style=for-the-badge"/>
+</p>
+
+<hr/>
+
+<p align="center">
+  <b>JAFOR IQBAL</b><br/>
+  <i>Learning Today • Building Tomorrow</i>
+</p>
