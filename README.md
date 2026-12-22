@@ -133,3 +133,11 @@ An AI-focused digital assistant project.
   <img src="https://github-profile-trophy.vercel.app/?username=Jaforiqbal45&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies" />
 </p>
 
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jaforiqbal45&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+</p>
+
