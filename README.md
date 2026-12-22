@@ -182,3 +182,87 @@ I'm passionate about technology, artificial intelligence, and modern digital inn
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A5CF6,100:141E30&height=110&section=footer"/>
 
 </div>
+
+<h2 align="center">🚀 Featured Projects</h2>
+<p align="center">A showcase of my projects and creative ideas.</p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+
+### 💎 ARIA AI Crypto Intelligence V2
+
+AI-powered crypto intelligence project.
+
+<a href="https://github.com/Jaforiqbal45/aria-ai-crypto-intelligence-v2">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 📊 ARIA AI Crypto Intelligence
+
+My crypto intelligence project.
+
+<a href="https://github.com/Jaforiqbal45/aria-ai-crypto-intelligence">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### 🤖 TakeOne Jarvis
+
+An AI-focused project exploring intelligent digital assistance.
+
+<a href="https://github.com/Jaforiqbal45/TakeOne-Jarvis">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-8A5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<h2 align="center">🚀 Featured Projects</h2>
+<p align="center">A showcase of my projects and creative ideas.</p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+
+### 💎 ARIA AI Crypto Intelligence V2
+
+AI-powered crypto intelligence project.
+
+<a href="https://github.com/Jaforiqbal45/aria-ai-crypto-intelligence-v2">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 📊 ARIA AI Crypto Intelligence
+
+My crypto intelligence project.
+
+<a href="https://github.com/Jaforiqbal45/aria-ai-crypto-intelligence">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### 🤖 TakeOne Jarvis
+
+An AI-focused project exploring intelligent digital assistance.
+
+<a href="https://github.com/Jaforiqbal45/TakeOne-Jarvis">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-8A5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+
