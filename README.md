@@ -101,3 +101,19 @@ I'm passionate about technology, artificial intelligence, and modern digital inn
   <b>JAFOR IQBAL</b><br/>
   <i>Learning Today • Building Tomorrow</i>
 </p>
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/jaforiqbal45">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101B3D,100:6D28D9&height=3&section=footer" width="100%"/>
+</p>
+
+<p align="center">
+  <i>Thank you for visiting my GitHub profile.</i>
+</p>
