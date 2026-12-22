@@ -117,3 +117,68 @@ I'm passionate about technology, artificial intelligence, and modern digital inn
 <p align="center">
   <i>Thank you for visiting my GitHub profile.</i>
 </p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:4B2C83,100:8A5CF6&height=220&section=header&text=JAFOR%20IQBAL&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Technology%20%7C%20Innovation&descAlignY=58&animation=fadeIn" width="100%"/>
+
+<img src="https://komarev.com/ghpvc/?username=Jaforiqbal45&label=PROFILE+VIEWS&color=8A5CF6&style=for-the-badge" />
+
+# 👋 Hello, I'm Jafor Iqbal
+
+### Exploring Technology • Learning AI • Building Ideas
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🌱 I’m continuously learning new technologies.
+- 🤖 Interested in Artificial Intelligence.
+- 💡 Passionate about creative ideas and innovation.
+- 🚀 Exploring software and digital solutions.
+- 🎯 My goal is to build useful technology projects.
+
+## 🎯 Interests
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-6C63FF?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Technology-303F9F?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Innovation-8A5CF6?style=for-the-badge&logo=lightning&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+</p>
+
+## 🛠️ Technologies I'm Exploring
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,github,git,androidstudio,vscode&theme=dark" />
+</p>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaforiqbal45&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaforiqbal45&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+
+<img src="https://streak-stats.demolab.com?user=Jaforiqbal45&theme=tokyonight&hide_border=true&border_radius=12" width="90%"/>
+
+</div>
+
+## 🌟 My Goals
+
+- Build meaningful software projects.
+- Improve my programming skills.
+- Explore AI-powered applications.
+- Learn and create something new every day.
+
+---
+
+<div align="center">
+
+### ✨ Keep Learning. Keep Building. Keep Growing.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A5CF6,100:141E30&height=110&section=footer"/>
+
+</div>
